@@ -1,0 +1,5 @@
+/target
+Cargo.lock
+data/penjualan.csv
+data/penjualan_item.csv
+data/struk/

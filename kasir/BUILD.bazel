@@ -1,0 +1,11 @@
+# Target crate Rattle untuk aplikasi kasir.
+#
+# `srcs` mengikuti default rule: glob(["src/**"]), jadi crate root-nya adalah
+# src/main.rs dan modul inti ikut terkompilasi sebagai bagian crate yang sama.
+# Build hanya bisa dilakukan dengan compiler Rattle (lihat README, bagian Rattle).
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "kasir",
+    deps = ["@rattle//library/std"],
+)

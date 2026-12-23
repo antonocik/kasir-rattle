@@ -1,0 +1,12 @@
+[package]
+name = "kasir"
+version = "0.1.0"
+edition = "2021"
+description = "Aplikasi kasir (point of sale) dalam Rattle dialect Rust"
+
+[[bin]]
+name = "kasir"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
